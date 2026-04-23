@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.MyApp.Splash" parent="Theme.SplashScreen">
+
+        <!-- Icon/logo -->
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+
+        <!-- Optional icon background -->
+        <item name="windowSplashScreenIconBackgroundColor">@color/white</item>
+
+        <!-- Theme after splash -->
+        <item name="postSplashScreenTheme">@style/Theme.HospitalManagementSystemPart2</item>
+
+        <item name="windowSplashScreenBackground">@android:color/holo_red_dark</item>
+    </style>
+
+    <style name="Theme.HospitalManagementSystemPart2" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

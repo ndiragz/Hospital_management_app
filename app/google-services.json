@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "353081304464",
+    "project_id": "hospital-management-data-e2dbd",
+    "storage_bucket": "hospital-management-data-e2dbd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:353081304464:android:30061a3cde38d4639b3f15",
+        "android_client_info": {
+          "package_name": "com.example.hospitalmanagementsystempart2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClhowLsaJXiK5y37q3xyMNkdwnjIzQHAU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
